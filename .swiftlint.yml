@@ -1,0 +1,23 @@
+disabled_rules:
+  - todo
+
+line_length:
+  warning: 140
+  error: 200
+  ignores_comments: true
+  ignores_urls: true
+  
+identifier_name:
+  min_length:
+    warning: 2
+    error: 2
+  excluded:
+    - xs
+    - sm
+    - md
+    - lg
+    - xl
+
+excluded:
+  - .build
+  - DerivedData

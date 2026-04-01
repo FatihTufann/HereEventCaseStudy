@@ -1,8 +1,8 @@
 //
 //  HereEventCaseStudyUITests.swift
-//  HereEventCaseStudyUITests
+//  HereEventCaseStudy
 //
-//  Created by Fatih Tufan on 30.03.2026.
+//  Created by Fatih Tufan on 31.03.2026.
 //
 
 import XCTest
@@ -23,12 +23,17 @@ final class HereEventCaseStudyUITests: XCTestCase {
     }
 
     @MainActor
-    func testExample() throws {
-        // UI tests must launch the application that they test.
+    func testWalletDashboard_SmokeElementsAreVisible() throws {
         let app = XCUIApplication()
         app.launch()
 
-        // Use XCTAssert and related functions to verify your tests produce the correct results.
+        XCTAssertTrue(app.tabBars.buttons["Wallet"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.navigationBars["Digital Wallet"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["Current Balance"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.buttons["Top Up"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["Linked Children"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["Recent Transactions"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.buttons["See All"].firstMatch.waitForExistence(timeout: 8))
     }
 
     @MainActor

@@ -1,8 +1,8 @@
 //
 //  HereEventCaseStudyUITestsLaunchTests.swift
-//  HereEventCaseStudyUITests
+//  HereEventCaseStudy
 //
-//  Created by Fatih Tufan on 30.03.2026.
+//  Created by Fatih Tufan on 31.03.2026.
 //
 
 import XCTest

@@ -2,16 +2,18 @@
 //  HereEventCaseStudyApp.swift
 //  HereEventCaseStudy
 //
-//  Created by Fatih Tufan on 30.03.2026.
+//  Created by Fatih Tufan on 31.03.2026.
 //
 
 import SwiftUI
 
 @main
 struct HereEventCaseStudyApp: App {
+    private let dependencies = AppDependencies(networkManager: NetworkManager())
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainTabBuilder.make(dependencies: dependencies)
         }
     }
 }

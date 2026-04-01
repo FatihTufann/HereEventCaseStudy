@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		970477112F7D34CA00D9875D /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 970477102F7D34CA00D9875D /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		970474372F7AADB400D9875D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		970474292F7AADB200D9875D /* HereEventCaseStudy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HereEventCaseStudy.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		970474362F7AADB400D9875D /* HereEventCaseStudyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HereEventCaseStudyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		970474402F7AADB400D9875D /* HereEventCaseStudyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HereEventCaseStudyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		970477102F7D34CA00D9875D /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +80,7 @@
 		970474202F7AADB200D9875D = {
 			isa = PBXGroup;
 			children = (
+				970477102F7D34CA00D9875D /* README.md */,
 				9704742B2F7AADB200D9875D /* HereEventCaseStudy */,
 				970474392F7AADB400D9875D /* HereEventCaseStudyTests */,
 				970474432F7AADB400D9875D /* HereEventCaseStudyUITests */,
@@ -106,6 +112,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				970476CB2F7BF16700D9875D /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				9704742B2F7AADB200D9875D /* HereEventCaseStudy */,
@@ -195,6 +202,9 @@
 			);
 			mainGroup = 970474202F7AADB200D9875D;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				970476C92F7BEF4F00D9875D /* XCRemoteSwiftPackageReference "SwiftLint" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9704742A2F7AADB200D9875D /* Products */;
 			projectDirPath = "";
@@ -212,6 +222,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				970477112F7D34CA00D9875D /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -265,6 +276,10 @@
 			isa = PBXTargetDependency;
 			target = 970474282F7AADB200D9875D /* HereEventCaseStudy */;
 			targetProxy = 970474412F7AADB400D9875D /* PBXContainerItemProxy */;
+		};
+		970476CB2F7BF16700D9875D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			productRef = 970476CA2F7BF16700D9875D /* SwiftLintBuildToolPlugin */;
 		};
 /* End PBXTargetDependency section */
 
@@ -405,6 +420,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -437,6 +453,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -578,6 +595,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		970476C92F7BEF4F00D9875D /* XCRemoteSwiftPackageReference "SwiftLint" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/realm/SwiftLint";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.63.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		970476CA2F7BF16700D9875D /* SwiftLintBuildToolPlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 970476C92F7BEF4F00D9875D /* XCRemoteSwiftPackageReference "SwiftLint" */;
+			productName = "plugin:SwiftLintBuildToolPlugin";
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 970474212F7AADB200D9875D /* Project object */;
 }
